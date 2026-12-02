@@ -1,0 +1,25 @@
+{
+ "amendmentSha256": "359c5ae6cfdd883827662a8d33b836493f3ab93c2a7d8b21afc0e79207b3d53d",
+ "format": "arbit-dvp-m3-3-prospective-commitment-v1",
+ "ledgerEntry": {
+  "archivedAt": "2026-12-02T00:17:38.569709+00:00",
+  "classification": "PROSPECTIVE",
+  "code": "4824ecc68ba1afa4f14a75c48fef1c8380a6aebd",
+  "contentSha256": "9373500a5392876ae0aa1efdaef783c26bb5f4650d104a1f036553cb8ff8b116",
+  "cutoff": "2026-12-04T01:15:00+00:00",
+  "entrySha256": "b35507db0a4491e0f3f4da66716a82e3143116fa20ea18584aaadba7d1445abf",
+  "files": {
+   "forecasts.csv": "d0743258fc1ca30720305940dc55d0a933070e51aa4c818818c30dd32c578a80",
+   "forecasts.parquet": "25bc39c65ddf5b538caa68f3a7002bef10b2637f131720a606b358584f13852c",
+   "league.json": "418921b535f45a63ce92310f05c835668483577f0e0914ecb862565ae7de1144",
+   "manifest.json": "4da74bbbb578fd6f9e5a6451b367d47e65b851d37205ca0277ce04b4235ce137"
+  },
+  "folder": "week-13",
+  "generatedAt": "2026-12-02T00:17:38.506319+00:00",
+  "previousEntrySha256": "1c9e33aa04070617777be1e6c8cbd92bc1aa46f517ba4d18ec56309a9a5bad4c",
+  "recordedAt": "2026-12-02T00:17:38.569860+00:00",
+  "season": 2026,
+  "week": 13
+ },
+ "note": "Hashes of the local archive; the league capture appears only as its SHA-256."
+}
